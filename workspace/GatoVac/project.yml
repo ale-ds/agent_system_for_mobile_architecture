@@ -1,0 +1,19 @@
+name: GatoVac
+options:
+  bundleIdPrefix: com.agentic
+targets:
+  GatoVac:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.agentic.GatoVac
+        SWIFT_VERSION: "6.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_NSUserNotificationsUsageDescription: "Permite enviar lembretes sobre as proximas doses de vacinas dos seus gatos."
+        INFOPLIST_KEY_NSPhotoLibraryUsageDescription: "O GatoVac precisa de acesso as fotos para selecionar imagens do gato e dos rotulos de vacina."
+        INFOPLIST_KEY_NSCameraUsageDescription: "O GatoVac precisa de acesso a camera para fotografar o gato e os rotulos de vacina."

@@ -1,0 +1,117 @@
+# ==============================================================================
+# 1. SEGREDOS, CREDENCIAIS E CERTIFICADOS
+# ==============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.cer
+*.key
+*.keystore
+*.mobileprovision
+
+# ==============================================================================
+# 2. PYTHON 3.13, AMBIENTES VIRTUAIS E CACHE DE EXECUCAO
+# ==============================================================================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.ipynb_checkpoints/
+
+# ==============================================================================
+# 3. MEMORIA DE EXECUCAO, CHECKPOINTS E TELEMETRIA LOCAL
+# ==============================================================================
+memory/*.db
+memory/*.db-shm
+memory/*.db-wal
+memory/*.sqlite
+memory/*.sqlite3
+memory/vector_db/
+memory/chroma/
+memory/faiss_index/
+telemetry/logs/
+telemetry/traces/
+*.log
+
+# ==============================================================================
+# 4. SISTEMA OPERACIONAL MACOS E EDITORES (CURSOR / VS CODE)
+# ==============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+.cursor/*
+!.cursor/rules/
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# 5. XCODE 26.1, SWIFT, XCODEGEN E BUILD IOS (WORKSPACE)
+# ==============================================================================
+# Artefatos intermediarios e DerivedData isolado
+workspace/**/.build/
+workspace/**/DerivedData/
+.build/
+DerivedData/
+SourcePackages/
+.swiftpm/
+
+# Configuracoes locais de usuario e esquema temporario do Xcode
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# O .xcodeproj e gerado deterministicamente a partir de project.yml via xcodegen
+workspace/**/*.xcodeproj/
+
+# Gerenciadores de dependencia e automacao de entrega (etapas futuras)
+Pods/
+Carthage/Build/
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output/
